@@ -2,7 +2,7 @@
 
 I’m a third-year Integrated M.Tech student in AI and Data Science at Devi Ahilya Vishwavidyalaya, Indore, graduating in 2029. I’m looking for a paid internship in backend development, applied AI or data engineering.
 
-I like working on a question that comes up in each of these projects. **What should the software do when the information it receives is incomplete?**
+**What should software do when the data is incomplete?** My vessel-tracking work is one example of how I approach that question.
 
 ## Vessel tracking and risk analysis
 
@@ -16,7 +16,7 @@ One edge case I’m interested in testing is a pair of vessels near 180° east a
 
 ## Food order
 
-**Python · SQLite · unittest**  |  Personal learning project
+**Python · SQLite · unittest**  |  Learning project forked from [akshitamishraaa/food-order](https://github.com/akshitamishraaa/food-order)
 
 The original C exercise reads a single word for a dish, which makes “Cold coffee” an awkward order. The Python version accepts multi-word menu items, rejects invalid quantities and stores each order’s unit price in SQLite. Four tests cover receipts, saved prices and invalid input.
 
