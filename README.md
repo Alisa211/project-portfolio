@@ -14,6 +14,14 @@ A gap in a vessel’s tracking history is a useful signal, but it can have sever
 
 One edge case I’m interested in testing is a pair of vessels near 180° east and 180° west. They can be neighbours even when their longitudes look far apart.
 
+## Food order
+
+**Python · SQLite · unittest**  |  Personal learning project
+
+The original C exercise reads a single word for a dish, which makes “Cold coffee” an awkward order. The Python version accepts multi-word menu items, rejects invalid quantities and stores each order’s unit price in SQLite. Four tests cover receipts, saved prices and invalid input.
+
+[Try the CLI](https://github.com/Alisa211/food-order#readme) · [Read the tests](https://github.com/Alisa211/food-order/blob/main/test_orders.py)
+
 ## Full-stack application projects
 
 | Project | Engineering focus | Current limitation |
